@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>비틀 브리더 — 개인정보 처리방침 · Privacy Policy · プライバシーポリシー</title>
+<style>
+  body { font-family: -apple-system, "Malgun Gothic", "Hiragino Sans", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+  h1 { font-size: 1.6em; border-bottom: 2px solid #eee; padding-bottom: 12px; margin-top: 48px; }
+  h1:first-of-type { margin-top: 0; }
+  h2 { font-size: 1.2em; margin-top: 32px; color: #8a5a1e; }
+  .meta { color: #777; font-size: 0.9em; }
+  .langs a { margin-right: 12px; }
+  ul { padding-left: 22px; }
+  code { background: #f4f1ea; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
+  .notice { background: #fff8e1; border: 1px solid #ffe082; padding: 12px 16px; border-radius: 8px; font-size: 0.9em; }
+  hr { border: none; border-top: 1px solid #eee; margin: 48px 0; }
+</style>
+</head>
+<body>
+
+<p class="langs"><a href="#korean">한국어</a><a href="#english">English</a><a href="#japanese">日本語</a></p>
+
+<!-- ───────────────────────── 한국어 ───────────────────────── -->
+<h1 id="korean">개인정보 처리방침</h1>
+<p class="meta"><strong>앱 이름:</strong> 비틀 브리더 (Beetle Breeder)<br>
+<strong>최종 업데이트:</strong> 2026-11-30<br>
+<strong>문의:</strong> pkhg3339@gmail.com</p>
+
+<p>비틀 브리더(이하 "앱")는 이용자의 개인정보를 소중히 다룹니다. 본 방침은 앱이 어떤 정보를 어떤 목적으로 처리하는지 설명합니다.</p>
+
+<h2>1. 게스트 플레이 (기본)</h2>
+<p>앱은 로그인 없이 게스트로 바로 플레이할 수 있습니다. 게스트 상태에서 모든 게임 데이터(곤충, 사육병, 코인, 기록, 도감 등)는 이용자 기기 내부에만 저장되며, 외부로 전송되지 않습니다.</p>
+
+<h2>2. 계정 연결 (선택) — Google · Apple</h2>
+<p>이용자가 직접 계정 연결을 선택한 경우에만 Google 로그인(Android · iOS) 또는 Apple로 로그인(iOS)을 사용합니다.</p>
+<ul>
+  <li><strong>수집/사용 정보:</strong> 계정 식별자(uid), 이메일 주소, 표시 이름. Apple로 로그인 시 이용자가 '이메일 가리기'를 고르면 Apple이 만든 중계 이메일 주소만 전달됩니다.</li>
+  <li><strong>목적:</strong> 클라우드 세이브 식별 및 기기 간 이어하기.</li>
+  <li><strong>처리 위탁:</strong> Google Firebase Authentication.</li>
+</ul>
+
+<h2>3. 클라우드 세이브 (계정 연결 시)</h2>
+<p>계정을 연결하면 게임 세이브가 클라우드에 저장됩니다(자동 백업 및 이용자가 직접 누르는 "지금 저장").</p>
+<ul>
+  <li><strong>저장 데이터:</strong> 게임 진행 데이터(곤충 · 사육병 · 알 낳기 세트 · 코인 · 도감 · 기록 · 장식 등)와 요약 정보(세이브 형식 버전, 앱 버전, 저장 시각, 코인, 곤충 수, 알 낳기 세트 수, 대표 곤충 이름, 튜토리얼 단계, 기기 모델명, 브리더 닉네임, 브리더 레벨, 도감 발견 수, 최고 기록 요약).</li>
+  <li><strong>저장 위치:</strong> Google Cloud Firestore (이용자 본인 uid 문서).</li>
+  <li><strong>접근 권한:</strong> 본인 uid만 접근 가능(보안 규칙).</li>
+  <li><strong>민감정보 미수집:</strong> 위치, 연락처, 사진, 통화기록 등은 수집하지 않습니다.</li>
+</ul>
+
+<h2>4. 광고 (보상형, 선택)</h2>
+<p>앱은 이용자가 보상 버튼을 직접 누른 경우에만 보상형 광고를 표시합니다. 광고가 화면에 갑자기 뜨지 않습니다.</p>
+<ul>
+  <li><strong>광고 제공:</strong> Google AdMob.</li>
+  <li><strong>사용 식별자:</strong> 광고 ID(Android AD_ID · iOS IDFA) — 광고 표시 및 빈도 제한 목적. iOS에서는 앱 추적 투명성(ATT) 창에서 이용자가 허락한 경우에만 IDFA를 씁니다.</li>
+  <li><strong>동의:</strong> 유럽경제지역 · 영국 등 법이 요구하는 지역에서는 광고 전에 Google의 동의 창(UMP)으로 개인화 광고 동의를 묻습니다. 동의하지 않아도 보상형 광고는 볼 수 있습니다(비개인화).</li>
+  <li>AdMob의 데이터 처리는 Google 광고 정책을 따릅니다: <a href="https://policies.google.com/technologies/ads" target="_blank">policies.google.com/technologies/ads</a></li>
+</ul>
+
+<h2>5. 인앱 결제 (선택)</h2>
+<p>앱 안에서 코인을 구매할 수 있습니다. 결제는 Google Play 결제 시스템 또는 Apple App Store가 처리하며, 앱은 카드 번호 등 결제 수단 정보를 받거나 저장하지 않습니다.</p>
+<ul>
+  <li><strong>앱이 다루는 정보:</strong> 구매 토큰(거래 식별자), 상품 식별자, 구매 시각 — 구매한 코인을 지급하고 환불 시 회수하기 위한 기록.</li>
+  <li><strong>저장 위치:</strong> 기기 내부. 계정을 연결한 경우 본인 계정(uid) 아래 클라우드에도 저장됩니다.</li>
+</ul>
+
+<h2>6. 기록 카드 공유 (선택)</h2>
+<p>이용자가 기록 카드의 공유 버튼을 누르면 카드 이미지가 기기의 공유 창으로 전달됩니다. 앱은 이 이미지를 서버로 보내지 않으며, 어디에 공유할지는 이용자가 고릅니다.</p>
+
+<h2>7. 권한 (Android)</h2>
+<ul>
+  <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>: 계정 연결 · 클라우드 저장 · 광고 · 결제.</li>
+  <li><code>AD_ID</code>: 보상형 광고.</li>
+  <li><code>POST_NOTIFICATIONS</code>: 사육 소식 알림(병 바꿀 때 · 번데기 · 어른벌레 · 크기 잴 때 · 대회 결과 · 경매 결과 등). 알림에는 곤충 그림을 쓰지 않습니다.</li>
+  <li><code>SYSTEM_ALERT_WINDOW</code>, <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code> (선택): "폰 위의 사육병" 떠 있는 창. 이용자가 직접 켤 때만 쓰며, 다른 앱의 화면을 읽거나 분석하지 않습니다.</li>
+  <li><code>SET_WALLPAPER</code> (선택): 사육실을 배경화면으로 쓸 때. 이용자가 직접 설정할 때만 씁니다.</li>
+</ul>
+<p>iOS에서는 알림 · 위젯 · 잠금화면 현황(라이브 액티비티)을 기기 안에서만 씁니다.</p>
+
+<h2>8. 계정 및 데이터 삭제 (Account &amp; Data Deletion)</h2>
+<p><strong>방법 1. 앱 안에서 직접 삭제(즉시, 별도 요청 불필요)</strong></p>
+<ul>
+  <li><strong>계정까지 완전히 삭제:</strong> 앱 → 설정 → 계정 → <strong>"계정 삭제"</strong>. 본인 확인(다시 로그인)을 거친 뒤 클라우드 저장본과 계정 정보가 즉시 삭제됩니다.</li>
+  <li><strong>진행만 초기화(계정은 유지):</strong> 앱 → 설정 → 계정 → "사육실 새로 시작"(연결 계정) 또는 게스트 사육실 초기화(게스트).</li>
+  <li><strong>로컬 데이터:</strong> 앱을 기기에서 제거하면 기기에 저장된 모든 게임 데이터가 함께 삭제됩니다.</li>
+</ul>
+<p><strong>방법 2. 이메일로 삭제 요청</strong> — 제목에 "비틀브리더 계정 삭제 요청", 본문에 연결한 계정의 이메일 주소를 적어 pkhg3339@gmail.com 으로 보내 주세요. 확인 후 <strong>영업일 기준 7일 이내</strong>에 해당 계정(uid)의 클라우드 데이터를 삭제하고 답장으로 알려 드립니다.</p>
+<ul>
+  <li><strong>삭제되는 데이터:</strong> 이메일 주소, 표시 이름, 사용자 식별자(uid), 클라우드에 저장된 게임 진행 데이터와 구매 기록 전부.</li>
+  <li><strong>보관될 수 있는 데이터:</strong> 없음(법령상 보관 의무가 생기는 경우는 예외이며 현재 해당 사항 없음). 결제 사실 자체는 Google · Apple의 거래 기록에 남을 수 있습니다.</li>
+</ul>
+
+<h2>9. 아동 관련</h2>
+<p>앱은 특정 연령대를 표적하지 않는 일반 게임입니다. 광고는 보상형이며 이용자가 고를 때에만 나옵니다.</p>
+
+<h2>10. 제3자 처리자</h2>
+<ul>
+  <li>Google Firebase (Authentication, Cloud Firestore)</li>
+  <li>Google AdMob · 사용자 메시지 플랫폼(UMP) — 보상형 광고 · 광고 동의</li>
+  <li>Google Play 결제 · Apple App Store — 인앱 구매</li>
+  <li>Apple로 로그인 (iOS)</li>
+</ul>
+<p>앱은 분석 · 오류 수집 도구를 쓰지 않습니다.</p>
+
+<h2>11. 변경</h2>
+<p>본 방침은 변경될 수 있으며, 변경 시 이 페이지와 앱 또는 스토어 페이지를 통해 안내합니다.</p>
+
+<h2>12. 문의</h2>
+<p>개인정보 관련 문의 · 삭제 요청: pkhg3339@gmail.com</p>
+
+<hr>
+
+<!-- ───────────────────────── English ───────────────────────── -->
+<h1 id="english">Privacy Policy</h1>
+<p class="meta"><strong>App name:</strong> Beetle Breeder<br>
+<strong>Last updated:</strong> 2026-11-30<br>
+<strong>Contact:</strong> pkhg3339@gmail.com</p>
+
+<p>Beetle Breeder (the "App") takes your privacy seriously. This policy explains what information the App processes and for what purpose.</p>
+
+<h2>1. Guest play (default)</h2>
+<p>You can start playing instantly as a guest, without signing in. While playing as a guest, all game data (beetles, jars, coins, records, Dex, etc.) is stored only on your device and is never sent anywhere else.</p>
+
+<h2>2. Account linking (optional) — Google · Apple</h2>
+<p>Google Sign-In (Android · iOS) or Sign in with Apple (iOS) is used only if you choose to link an account.</p>
+<ul>
+  <li><strong>Information collected/used:</strong> account identifier (uid), email address, display name. With Sign in with Apple, if you choose "Hide My Email", only the relay address created by Apple is shared.</li>
+  <li><strong>Purpose:</strong> identifying your cloud save and continuing your progress across devices.</li>
+  <li><strong>Processor:</strong> Google Firebase Authentication.</li>
+</ul>
+
+<h2>3. Cloud save (when an account is linked)</h2>
+<p>Once you link an account, your game save is stored in the cloud (automatic backups, and when you tap "Save now").</p>
+<ul>
+  <li><strong>Data stored:</strong> game progress (beetles, jars, egg-laying sets, coins, Dex, records, decorations, etc.) and a summary (save format version, app version, save time, coins, number of beetles, number of egg-laying sets, showcase beetle's name, tutorial step, device model, breeder nickname, breeder level, Dex count, best-record summary).</li>
+  <li><strong>Storage location:</strong> Google Cloud Firestore (a document keyed to your own uid).</li>
+  <li><strong>Access:</strong> only your own uid can access it (enforced by security rules).</li>
+  <li><strong>No sensitive data collected:</strong> location, contacts, photos, call records, etc. are never collected.</li>
+</ul>
+
+<h2>4. Ads (rewarded, optional)</h2>
+<p>The App only shows rewarded ads when you tap a reward button yourself. Ads never appear on screen unprompted.</p>
+<ul>
+  <li><strong>Ad provider:</strong> Google AdMob.</li>
+  <li><strong>Identifier used:</strong> advertising ID (Android AD_ID · iOS IDFA) — to show ads and limit frequency. On iOS, the IDFA is used only if you allow it in the App Tracking Transparency prompt.</li>
+  <li><strong>Consent:</strong> where the law requires it (e.g. the EEA and the UK), Google's consent form (UMP) asks for consent to personalized ads before any ad is shown. You can still watch rewarded ads if you decline (non-personalized).</li>
+  <li>AdMob's data processing follows Google's ad policies: <a href="https://policies.google.com/technologies/ads" target="_blank">policies.google.com/technologies/ads</a></li>
+</ul>
+
+<h2>5. In-app purchases (optional)</h2>
+<p>You can buy coins in the App. Payments are handled by Google Play Billing or the Apple App Store; the App never receives or stores card numbers or other payment details.</p>
+<ul>
+  <li><strong>Information the App handles:</strong> purchase token (transaction ID), product ID and purchase time — kept to deliver purchased coins and to take them back if a purchase is refunded.</li>
+  <li><strong>Storage location:</strong> on your device; if you have linked an account, also in the cloud under your own uid.</li>
+</ul>
+
+<h2>6. Sharing a record card (optional)</h2>
+<p>When you tap the share button on a record card, the card image is handed to your device's share sheet. The App does not upload the image anywhere; you choose where to share it.</p>
+
+<h2>7. Permissions (Android)</h2>
+<ul>
+  <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>: account linking, cloud save, ads and purchases.</li>
+  <li><code>AD_ID</code>: rewarded ads.</li>
+  <li><code>POST_NOTIFICATIONS</code>: care updates (time to change a jar, pupation, emergence, ready to measure, contest and auction results, etc.). Notifications never show insect pictures.</li>
+  <li><code>SYSTEM_ALERT_WINDOW</code>, <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code> (optional): the floating "jar on your phone" window. Used only when you turn it on; it never reads or analyzes other apps' screens.</li>
+  <li><code>SET_WALLPAPER</code> (optional): using your breeding room as wallpaper, only when you set it yourself.</li>
+</ul>
+<p>On iOS, notifications, widgets and Live Activities run on your device only.</p>
+
+<h2>8. Account &amp; data deletion</h2>
+<p><strong>Option 1. Delete in the App (immediate, no request needed)</strong></p>
+<ul>
+  <li><strong>Delete your account completely:</strong> App → Settings → Account → <strong>"Delete account"</strong>. After you confirm it's you by signing in again, your cloud save and account information are deleted immediately.</li>
+  <li><strong>Reset progress only (keep the account):</strong> App → Settings → Account → "Start a new breeding room" (linked account) or reset the guest breeding room (guest).</li>
+  <li><strong>Local data:</strong> uninstalling the App removes all game data stored on your device.</li>
+</ul>
+<p><strong>Option 2. Request by email</strong> — send a request to pkhg3339@gmail.com with the subject "Beetle Breeder account deletion request" and the email address of the linked account. We will delete the cloud data for that account (uid) within <strong>7 business days</strong> and confirm by reply.</p>
+<ul>
+  <li><strong>Data deleted:</strong> email address, display name, user ID (uid), and all game progress and purchase records stored in the cloud.</li>
+  <li><strong>Data retained:</strong> none (except where required by law — not currently applicable). The payment itself may remain in Google's or Apple's transaction records.</li>
+</ul>
+
+<h2>9. Children</h2>
+<p>The App is a general-audience game and does not target any particular age group. Ads are rewarded and shown only when you choose to watch them.</p>
+
+<h2>10. Third-party processors</h2>
+<ul>
+  <li>Google Firebase (Authentication, Cloud Firestore)</li>
+  <li>Google AdMob · User Messaging Platform (UMP) — rewarded ads and ad consent</li>
+  <li>Google Play Billing · Apple App Store — in-app purchases</li>
+  <li>Sign in with Apple (iOS)</li>
+</ul>
+<p>The App does not use any analytics or crash-reporting tools.</p>
+
+<h2>11. Changes</h2>
+<p>This policy may change; we will announce changes on this page and in the App or on the store page.</p>
+
+<h2>12. Contact</h2>
+<p>Privacy questions and deletion requests: pkhg3339@gmail.com</p>
+
+<hr>
+
+<!-- ───────────────────────── 日本語 ───────────────────────── -->
+<h1 id="japanese">プライバシーポリシー</h1>
+<p class="meta"><strong>アプリ名:</strong> ビートルブリーダー(Beetle Breeder)<br>
+<strong>最終更新日:</strong> 2026-11-30<br>
+<strong>お問い合わせ:</strong> pkhg3339@gmail.com</p>
+
+<p>ビートルブリーダー(以下「本アプリ」)は、利用者の個人情報を大切に扱います。本ポリシーでは、本アプリがどのような情報をどのような目的で取り扱うかを説明します。</p>
+
+<h2>1. ゲストプレイ(標準)</h2>
+<p>本アプリはログインせずにゲストとしてすぐに遊べます。ゲストの間、すべてのゲームデータ(昆虫・飼育ボトル・コイン・記録・図鑑など)は端末内にのみ保存され、外部に送信されることはありません。</p>
+
+<h2>2. アカウント連携(任意)— Google・Apple</h2>
+<p>利用者が自分でアカウント連携を選んだ場合にのみ、Googleでログイン(Android・iOS)またはAppleでサインイン(iOS)を使用します。</p>
+<ul>
+  <li><strong>取得・利用する情報:</strong> アカウント識別子(uid)、メールアドレス、表示名。Appleでサインインで「メールを非公開」を選んだ場合は、Appleが作成した中継用メールアドレスのみが渡されます。</li>
+  <li><strong>目的:</strong> クラウドセーブの識別と、端末をまたいだ続きのプレイ。</li>
+  <li><strong>委託先:</strong> Google Firebase Authentication。</li>
+</ul>
+
+<h2>3. クラウドセーブ(アカウント連携時)</h2>
+<p>アカウントを連携すると、ゲームのセーブデータがクラウドに保存されます(自動バックアップ、および利用者が押す「今すぐ保存」)。</p>
+<ul>
+  <li><strong>保存するデータ:</strong> ゲームの進行データ(昆虫・飼育ボトル・産卵セット・コイン・図鑑・記録・飾りなど)と概要(セーブ形式のバージョン、アプリのバージョン、保存日時、コイン、昆虫の数、産卵セットの数、代表の昆虫の名前、チュートリアルの段階、端末の機種名、ブリーダーのニックネーム、ブリーダーレベル、図鑑の発見数、最高記録の概要)。</li>
+  <li><strong>保存場所:</strong> Google Cloud Firestore(利用者本人のuidの文書)。</li>
+  <li><strong>アクセス権:</strong> 本人のuidのみがアクセスできます(セキュリティルール)。</li>
+  <li><strong>機微な情報は取得しません:</strong> 位置情報、連絡先、写真、通話履歴などは取得しません。</li>
+</ul>
+
+<h2>4. 広告(リワード、任意)</h2>
+<p>本アプリは、利用者が自分で報酬ボタンを押した場合にのみリワード広告を表示します。広告が突然画面に出ることはありません。</p>
+<ul>
+  <li><strong>広告の提供:</strong> Google AdMob。</li>
+  <li><strong>使用する識別子:</strong> 広告ID(Android AD_ID・iOS IDFA)— 広告の表示と表示回数の制限のため。iOSでは「Appのトラッキングの透明性(ATT)」で利用者が許可した場合にのみIDFAを使用します。</li>
+  <li><strong>同意:</strong> 欧州経済領域・英国など法律で求められる地域では、広告を表示する前にGoogleの同意画面(UMP)でパーソナライズ広告への同意を確認します。同意しなくてもリワード広告は見られます(非パーソナライズ)。</li>
+  <li>AdMobのデータ処理はGoogleの広告ポリシーに従います: <a href="https://policies.google.com/technologies/ads" target="_blank">policies.google.com/technologies/ads</a></li>
+</ul>
+
+<h2>5. アプリ内課金(任意)</h2>
+<p>本アプリ内でコインを購入できます。決済はGoogle Playの課金システムまたはApple App Storeが処理し、本アプリがカード番号などの決済情報を受け取ったり保存したりすることはありません。</p>
+<ul>
+  <li><strong>本アプリが扱う情報:</strong> 購入トークン(取引ID)、商品ID、購入日時 — 購入したコインを付与し、返金時に回収するための記録。</li>
+  <li><strong>保存場所:</strong> 端末内。アカウントを連携している場合は、本人のアカウント(uid)のもとでクラウドにも保存されます。</li>
+</ul>
+
+<h2>6. 記録カードの共有(任意)</h2>
+<p>記録カードの共有ボタンを押すと、カードの画像が端末の共有画面に渡されます。本アプリがこの画像をサーバーに送ることはなく、共有先は利用者が選びます。</p>
+
+<h2>7. 権限(Android)</h2>
+<ul>
+  <li><code>INTERNET</code>、<code>ACCESS_NETWORK_STATE</code>: アカウント連携・クラウド保存・広告・課金。</li>
+  <li><code>AD_ID</code>: リワード広告。</li>
+  <li><code>POST_NOTIFICATIONS</code>: 飼育のお知らせ(ボトル交換のころ・蛹化・羽化・測定できるとき・大会やオークションの結果など)。通知に昆虫の絵は使いません。</li>
+  <li><code>SYSTEM_ALERT_WINDOW</code>、<code>FOREGROUND_SERVICE</code>、<code>FOREGROUND_SERVICE_SPECIAL_USE</code>(任意): 「スマホの上の飼育ボトル」フローティング表示。利用者が自分でオンにしたときのみ使用し、他のアプリの画面を読み取ったり分析したりしません。</li>
+  <li><code>SET_WALLPAPER</code>(任意): 飼育部屋を壁紙にするとき。利用者が自分で設定したときのみ使用します。</li>
+</ul>
+<p>iOSでは、通知・ウィジェット・ライブアクティビティを端末内でのみ使用します。</p>
+
+<h2>8. アカウントとデータの削除</h2>
+<p><strong>方法1. アプリ内で削除(すぐに完了、申請不要)</strong></p>
+<ul>
+  <li><strong>アカウントごと完全に削除:</strong> アプリ → 設定 → アカウント → <strong>「アカウント削除」</strong>。本人確認(再ログイン)のあと、クラウドのセーブデータとアカウント情報がすぐに削除されます。</li>
+  <li><strong>進行だけをリセット(アカウントは維持):</strong> アプリ → 設定 → アカウント →「新しい飼育部屋をはじめる」(連携アカウント)またはゲストの飼育部屋のリセット(ゲスト)。</li>
+  <li><strong>端末内のデータ:</strong> アプリを端末から削除すると、端末に保存されたゲームデータもすべて削除されます。</li>
+</ul>
+<p><strong>方法2. メールで削除を依頼</strong> — 件名に「ビートルブリーダー アカウント削除依頼」、本文に連携したアカウントのメールアドレスを書いて pkhg3339@gmail.com まで送ってください。確認後、<strong>7営業日以内</strong>に該当アカウント(uid)のクラウドデータを削除し、返信でお知らせします。</p>
+<ul>
+  <li><strong>削除されるデータ:</strong> メールアドレス、表示名、ユーザー識別子(uid)、クラウドに保存されたゲームの進行データと購入記録のすべて。</li>
+  <li><strong>保管される可能性のあるデータ:</strong> なし(法令上の保管義務が生じる場合を除く。現在該当なし)。決済の事実そのものはGoogle・Appleの取引記録に残る場合があります。</li>
+</ul>
+
+<h2>9. お子さまについて</h2>
+<p>本アプリは特定の年齢層を対象としない一般向けのゲームです。広告はリワード形式で、利用者が選んだときにのみ表示されます。</p>
+
+<h2>10. 第三者の処理者</h2>
+<ul>
+  <li>Google Firebase(Authentication、Cloud Firestore)</li>
+  <li>Google AdMob・ユーザー メッセージング プラットフォーム(UMP)— リワード広告と広告の同意</li>
+  <li>Google Play の課金・Apple App Store — アプリ内課金</li>
+  <li>Appleでサインイン(iOS)</li>
+</ul>
+<p>本アプリは分析ツールやクラッシュ収集ツールを使用していません。</p>
+
+<h2>11. 変更</h2>
+<p>本ポリシーは変更されることがあります。変更する場合は、このページおよびアプリまたはストアページでお知らせします。</p>
+
+<h2>12. お問い合わせ</h2>
+<p>個人情報に関するお問い合わせ・削除のご依頼: pkhg3339@gmail.com</p>
+
+</body>
+</html>
